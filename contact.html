@@ -56,196 +56,85 @@
           <span class="hero-script-note">let's get in touch</span>
         </div>
         <p class="hero-lead">
-          Interested in working together on content management, data analytics, or web &amp; mobile development? Send a note below or reach out directly.
+          Interested in working together on content management, data analytics, or web &amp; mobile development? Reach out directly using the details below.
         </p>
       </div>
     </header>
 
     <main>
-      <div class="container contact-grid">
-        <!-- Left Column: Interactive Contact Form -->
-        <section class="editorial-panel" aria-labelledby="formHeading">
-          <p class="panel-kicker">01 / Direct Inquiry</p>
-          <h2 class="panel-heading" id="formHeading">Send me a message</h2>
+      <div class="container grid-2">
+        <!-- Contact Details Card -->
+        <section class="olive-card" aria-labelledby="detailsHeading">
+          <div class="olive-card-header">
+            <h2 class="olive-card-title" id="detailsHeading">Contact Details</h2>
+            <span class="olive-card-script" aria-hidden="true">reach out</span>
+          </div>
 
-          <form id="contactForm" novalidate>
-            <div class="form-alert" id="formAlert" role="alert" aria-live="polite"></div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">
-                  Name <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  class="form-control"
-                  placeholder="Your full name"
-                  autocomplete="name"
-                  required
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value info-value--row">
+                <!-- Replace with your real email address -->
+                <a href="mailto:edriana.makhran@example.com">edriana.makhran@example.com</a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copyEmailBtn"
+                  data-email="edriana.makhran@example.com"
+                  aria-label="Copy email address"
                 >
-                <span class="field-error" id="nameError" aria-live="polite"></span>
-              </div>
-
-              <div class="form-group">
-                <label for="email">
-                  Email <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  class="form-control"
-                  placeholder="you@example.com"
-                  autocomplete="email"
-                  required
-                >
-                <span class="field-error" id="emailError" aria-live="polite"></span>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="subject">
-                Subject <span class="required-mark" aria-hidden="true">*</span>
-              </label>
-              <input
-                type="text"
-                id="subject"
-                name="subject"
-                class="form-control"
-                placeholder="Internship opportunity, project inquiry, or hello"
-                required
-              >
-              <span class="field-error" id="subjectError" aria-live="polite"></span>
-            </div>
-
-            <div class="form-group">
-              <div class="label-row">
-                <label for="message">
-                  Message <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <span class="char-counter" id="charCounter" aria-live="polite">0 / 500</span>
-              </div>
-              <textarea
-                id="message"
-                name="message"
-                class="form-control"
-                rows="5"
-                maxlength="500"
-                placeholder="Write your message here..."
-                required
-              ></textarea>
-              <span class="field-error" id="messageError" aria-live="polite"></span>
-            </div>
-
-            <div class="form-actions">
-              <button type="submit" class="btn btn-send">
-                <span>Send Message</span>
-                <span aria-hidden="true">&rarr;</span>
-              </button>
-              <span class="form-hint">* required fields</span>
-            </div>
-          </form>
+                  Copy
+                </button>
+              </span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Phone</span>
+              <span class="info-value">
+                <!-- Replace with your phone number -->
+                +60 12-345 6789
+              </span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">
+                <!-- Replace with your city / state -->
+                Malaysia
+              </span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Social &amp; Links</span>
+              <span class="info-value">
+                <!-- Replace URLs with your LinkedIn and GitHub profiles -->
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;/&nbsp;
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </span>
+            </li>
+          </ul>
         </section>
 
-        <!-- Right Column: Olive Contact Details + Referees -->
-        <aside class="contact-sidebar" aria-label="Contact details and referees">
-          <section class="olive-card" aria-labelledby="detailsHeading">
-            <div class="olive-card-header">
-              <h2 class="olive-card-title" id="detailsHeading">Contact Details</h2>
-              <span class="olive-card-script" aria-hidden="true">reach out</span>
-            </div>
+        <!-- Referees Card -->
+        <section class="clean-card" aria-labelledby="refereesHeading">
+          <div class="referee-card-header">
+            <h2 class="referee-card-title" id="refereesHeading">Referees</h2>
+            <span class="badge">References</span>
+          </div>
 
-            <ul class="info-list">
-              <li class="info-item">
-                <span class="info-label">Email</span>
-                <span class="info-value info-value--row">
-                  <!-- Replace with your real email address -->
-                  <a href="mailto:edriana.makhran@example.com">edriana.makhran@example.com</a>
-                  <button
-                    type="button"
-                    class="copy-btn"
-                    id="copyEmailBtn"
-                    data-email="edriana.makhran@example.com"
-                    aria-label="Copy email address"
-                  >
-                    Copy
-                  </button>
-                </span>
-              </li>
-              <li class="info-item">
-                <span class="info-label">Phone</span>
-                <span class="info-value">
-                  <!-- Replace with your phone number -->
-                  +60 12-345 6789
-                </span>
-              </li>
-              <li class="info-item">
-                <span class="info-label">Location</span>
-                <span class="info-value">
-                  <!-- Replace with your city / state -->
-                  Malaysia
-                </span>
-              </li>
-              <li class="info-item">
-                <span class="info-label">Social &amp; Links</span>
-                <span class="info-value">
-                  <!-- Replace URLs with your LinkedIn and GitHub profiles -->
-                  <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;/&nbsp;
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </span>
-              </li>
-            </ul>
-          </section>
+          <div class="referee-list">
+            <article class="referee-item">
+              <h3 class="referee-name">Dr. / Madam [Academic Referee Name]</h3>
+              <p class="referee-role">Lecturer, Faculty of Information Management</p>
+              <p class="referee-contact">referee1@university.edu.my · +60 3-0000 0000</p>
+            </article>
 
-          <section class="clean-card" aria-labelledby="refereesHeading">
-            <div class="referee-card-header">
-              <h2 class="referee-card-title" id="refereesHeading">Referees</h2>
-              <span class="badge">02 / References</span>
-            </div>
-
-            <div class="referee-list">
-              <article class="referee-item">
-                <h3 class="referee-name">Dr. / Madam [Academic Referee Name]</h3>
-                <p class="referee-role">Lecturer, Faculty of Information Management</p>
-                <p class="referee-contact">referee1@university.edu.my · +60 3-0000 0000</p>
-              </article>
-
-              <article class="referee-item">
-                <h3 class="referee-name">[Referee Name]</h3>
-                <p class="referee-role">Position, Organisation</p>
-                <p class="referee-contact">referee2@example.com · +60 12-000 0000</p>
-              </article>
-            </div>
-          </section>
-        </aside>
+            <article class="referee-item">
+              <h3 class="referee-name">[Referee Name]</h3>
+              <p class="referee-role">Position, Organisation</p>
+              <p class="referee-contact">referee2@example.com · +60 12-000 0000</p>
+            </article>
+          </div>
+        </section>
       </div>
     </main>
-
-    <!-- Success Pop-up Modal -->
-    <div
-      class="modal-backdrop"
-      id="successModal"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modalTitle"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog">
-        <div class="modal-header">
-          <h2 class="modal-title" id="modalTitle">Message Sent</h2>
-          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close popup">&times;</button>
-        </div>
-        <div class="modal-body">
-          <p class="modal-script" aria-hidden="true">thank you</p>
-          <h2>Note received</h2>
-          <p id="modalMessage">Your message has been sent successfully. I will get back to you soon.</p>
-          <div class="modal-summary" id="modalSummary"></div>
-          <button type="button" class="btn btn-send" id="modalOkBtn">Done</button>
-        </div>
-      </div>
-    </div>
 
     <footer class="site-footer">
       <div class="container footer-inner">
