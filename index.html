@@ -1,50 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Edriana Makhran • home</title>
-        <meta name="description" content="e-Resume of me, 1st Year Bachelor of Information Science (Hons) in Content Management student">
-        <meta name="author" content="Edriana Makhran">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Instrument=Serif&family=Karla:wght@400;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-        <header class="site-header">
-            <div class="container nav-bar">
-                <a href="student.html" class="logo" title="Edriana Makhran">EHM<span class="script">❀</span></a>
-                <button class="nav-toggle" id="navToggle" aria-label="toggle navigation" aria-expanded="false">☰</button>
-                <nav aria-label="main navigation">
-                    <ul class="nav-links" id="navLinks">
-                        <li><a href="index.html" class="active">home</a></li>
-                        <li><a href="about.html">about</a></li>
-                        <li><a href="education.html">edu</a></li>
-                        <li><a href="experience.html">experience</a></li>
-                        <li><a href="projects.html">projects</a></li>
-                        <li><a href="skills.html">skills</a></li>
-                        <li><a href="achievements.html">achievements</a></li>
-                        <li
-                    </ul>
-                </nav>
-            </div>
-        </header>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edriana Makhran • Home</title>
+    <meta name="keywords" content="Edriana Makhran, e-resume, portfolio, Information Science, Content Management, UiTM, IMS458, web design">
+    <meta name="description" content="Official e-Resume of Edriana Makhran, 1st Year Bachelor of Information Science (Hons) in Content Management student seeking internship opportunities.">
+    <meta name="author" content="Edriana Makhran">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&family=Karla:wght@400;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+    <!-- Announcement Strip -->
+    <div class="announcement-bar">
+      Currently seeking internship opportunities in Content Management, Data Analytics &amp; Web/Mobile Dev
+      <a href="contact.html">Get in touch &rarr;</a>
+    </div>
 
-<main>
-    <section class="container hero">
-        <div>
-            <p class="script">hello, i am</p>
-            <h1>Edriana Makhran</h1>
-            <p>
-                I care about how information and data are presented and utilized.<br>
-                Currently seeking internship opportunities in content management, data analytics & web/mobile dev.<br>
-            </p>
-            <div class="hero-actions">
-                <a href="education.html" class="btn btn-solid">resume</a>
-                <a href="contact.html" class="btn btn-outline">let's connect</a>
-            </div>
+    <!-- Consistent Navigation Area -->
+    <div class="site-nav-wrap">
+      <div class="container nav-bar">
+        <a href="student.html" class="logo" title="Student details — Edriana Makhran">
+          <img src="images/logo.png" alt="Edriana Makhran logo" class="logo-img" width="38" height="34"><sup class="logo-flower-sup" aria-hidden="true">&#10047;</sup>
+        </a>
+
+        <nav aria-label="Main navigation">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-right">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
+          <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
         </div>
-        
-    </section>
-</main>
+      </div>
+    </div>
+
+    <!-- Header Area with Header Image -->
+    <header class="editorial-hero">
+      <img src="images/header-banner.svg" alt="Ballet pink and olive editorial header banner" class="header-banner-img">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span>E-RESUME · EDITION 2026</span>
+          <span>BACHELOR OF INFORMATION SCIENCE (HONS)</span>
+        </div>
+        <div class="hero-title-row">
+          <h1>Edriana Makhran</h1>
+          <span class="hero-script-note">hello, welcome</span>
+        </div>
+        <p class="hero-lead">
+          I care about how information and data are presented and utilized. Currently seeking internship opportunities in content management, data analytics, and web or mobile development.
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <div class="container">
+        <!-- Introduction Section -->
+        <section class="section-block home-hero-grid" aria-labelledby="introHeading">
+          <div class="editorial-panel">
+            <p class="panel-kicker">01 / Introduction</p>
+            <h2 class="panel-heading" id="introHeading">Turning information into clear digital experiences</h2>
+            <p>
+              I am a <strong>1st Year Bachelor of Information Science (Hons) in Content Management</strong> student with a passion for clean visual storytelling, structured information design, and user-focused web applications.
+            </p>
+            <p>
+              Through hackathons, startup bootcamps, and hands-on development projects such as <em>KampusKash</em>, <em>Lentra Ilmu</em>, and <em>Angkat Kain</em>, I combine content strategy with practical HTML5, CSS3, JavaScript, and database skills.
+            </p>
+
+            <div class="hero-actions">
+              <a href="education.html" class="btn btn-solid">View Resume &rarr;</a>
+              <a href="projects.html" class="btn btn-outline">Explore Projects</a>
+              <a href="contact.html" class="btn btn-outline">Let's Connect</a>
+            </div>
+
+            <!-- Interactive Multimedia Audio Intro -->
+            <div class="media-box">
+              <div class="media-box-head">
+                <span class="mono" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;">Interactive Audio Greeting</span>
+                <span id="greetingStatus" class="mono" style="font-size: 0.72rem; color: var(--text-muted);">Click to listen</span>
+              </div>
+              <button type="button" class="btn btn-outline" id="playGreetingBtn">&#9654; Play Audio Intro</button>
+            </div>
+          </div>
+
+          <figure class="portrait-frame">
+            <a href="about.html" title="Read more about Edriana Makhran">
+              <img src="images/profile-placeholder.svg" alt="Portrait illustration placeholder of Edriana Makhran" width="420" height="500">
+            </a>
+            <figcaption>Edriana Makhran · Content Management &amp; Web Design</figcaption>
+          </figure>
+        </section>
+
+        <!-- Highlights Grid -->
+        <section class="section-block grid-3" aria-label="Key highlights">
+          <article class="clean-card">
+            <p class="panel-kicker">Education</p>
+            <h3 style="font-family: var(--font-serif); font-size: 1.6rem; font-weight: 400; margin: 4px 0 8px;">Information Science</h3>
+            <p style="margin: 0 0 12px; color: var(--text-muted);">
+              Focusing on content management, web design, information architecture, and database fundamentals.
+            </p>
+            <a href="education.html" class="project-link">View Education &rarr;</a>
+          </article>
+
+          <article class="olive-card">
+            <p class="mono" style="font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.14em; color: #f8c3d7; margin: 0 0 4px;">Achievement</p>
+            <h3 style="font-family: var(--font-serif); font-size: 1.6rem; font-weight: 400; margin: 4px 0 8px;">First Runner-Up</h3>
+            <p style="margin: 0 0 12px; opacity: 0.9;">
+              KrackedDev Mini Hackathon 2026 for <strong>KampusKash</strong>, a student finance management platform.
+            </p>
+            <a href="achievements.html" style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: #f8c3d7; border-bottom: 1px solid #f8c3d7;">View Achievements &rarr;</a>
+          </article>
+
+          <article class="clean-card">
+            <p class="panel-kicker">Technical Stack</p>
+            <h3 style="font-family: var(--font-serif); font-size: 1.6rem; font-weight: 400; margin: 4px 0 8px;">Web &amp; Digital Tools</h3>
+            <p style="margin: 0 0 12px; color: var(--text-muted);">
+              HTML5, CSS3, JavaScript, JSON, MySQL, UI/UX design, Canva, Notion, and CapCut.
+            </p>
+            <a href="skills.html" class="project-link">View Skills &rarr;</a>
+          </article>
+        </section>
+
+        <!-- Sitemap Section (linked from Footer) -->
+        <section class="section-block" id="sitemap" aria-labelledby="sitemapHeading">
+          <p class="panel-kicker">02 / Site Structure</p>
+          <h2 class="panel-heading" id="sitemapHeading">Website Sitemap</h2>
+          <div class="sitemap-grid">
+            <a href="index.html" class="sitemap-link"><strong>Home</strong><span>index.html</span></a>
+            <a href="about.html" class="sitemap-link"><strong>About Me</strong><span>about.html</span></a>
+            <a href="education.html" class="sitemap-link"><strong>Education</strong><span>education.html</span></a>
+            <a href="experience.html" class="sitemap-link"><strong>Experience</strong><span>experience.html</span></a>
+            <a href="projects.html" class="sitemap-link"><strong>Projects</strong><span>projects.html</span></a>
+            <a href="skills.html" class="sitemap-link"><strong>Skills</strong><span>skills.html</span></a>
+            <a href="achievements.html" class="sitemap-link"><strong>Achievements</strong><span>achievements.html</span></a>
+            <a href="contact.html" class="sitemap-link"><strong>Contact</strong><span>contact.html</span></a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer Disclaimer Area -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Personal e-Resume for IMS458 &mdash; Web Design and Development</strong>
+          <span class="footer-sep">|</span>
+          Student ID: 2026101621<br>
+          &copy; 2026 Edriana Makhran
+          <span class="footer-sep">|</span>
+          Best viewed in Chrome, 1366 &times; 768
+          <span class="footer-sep">|</span>
+          Author: Edriana Makhran
+        </div>
+        <div class="footer-links">
+          <a href="contact.html">Contact</a>
+          <span class="footer-sep">|</span>
+          <a href="index.html#sitemap">Sitemap</a>
+          <span class="footer-sep">|</span>
+          <a href="student.html">Student Info</a>
+        </div>
+      </div>
+    </footer>
+    <!-- Floating Back-to-Top Side Bubble -->
+    <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">&uarr;</a>
+
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
