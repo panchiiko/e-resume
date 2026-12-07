@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edriana Makhran • Projects</title>
+    <meta name="keywords" content="Edriana Makhran, projects, KampusKash, Lentra Ilmu, Angkat Kain, UI/UX, web development">
+    <meta name="description" content="Selected web and mobile projects by Edriana Makhran: KampusKash, Lentra Ilmu, and Angkat Kain.">
+    <meta name="author" content="Edriana Makhran">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&family=Karla:wght@400;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+    <div class="announcement-bar">
+      Currently seeking internship opportunities in Content Management, Data Analytics &amp; Web/Mobile Dev
+      <a href="contact.html">Get in touch &rarr;</a>
+    </div>
+
+    <div class="site-nav-wrap">
+      <div class="container nav-bar">
+        <a href="student.html" class="logo" title="Student details — Edriana Makhran">
+          <img src="images/logo.png" alt="Edriana Makhran logo" class="logo-img" width="38" height="34"><sup class="logo-flower-sup" aria-hidden="true">&#10047;</sup>
+        </a>
+
+        <nav aria-label="Main navigation">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-right">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
+          <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+        </div>
+      </div>
+    </div>
+
+    <header class="editorial-hero">
+      <img src="images/header-banner.svg" alt="Ballet pink and olive editorial header banner" class="header-banner-img">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span>E-RESUME · PROJECTS</span>
+          <span>SELECTED WORK</span>
+        </div>
+        <div class="hero-title-row">
+          <h1>Projects</h1>
+          <span class="hero-script-note">built with care</span>
+        </div>
+        <p class="hero-lead">
+          Filter by project status below to explore my ongoing builds, in-development platforms, and interactive demo applications.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- Interactive JS Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by status">
+          <button type="button" class="btn btn-filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="btn btn-filter" data-filter="ongoing" aria-pressed="false">Ongoing</button>
+          <button type="button" class="btn btn-filter" data-filter="development" aria-pressed="false">In development</button>
+          <button type="button" class="btn btn-filter" data-filter="demo" aria-pressed="false">Demo</button>
+          <span class="filter-count" id="filterCount">Showing 3 of 3 projects</span>
+        </div>
+
+        <!-- Projects Grid -->
+        <section class="grid-3" aria-label="Project showcase">
+          <article class="project-card" data-category="ongoing">
+            <a href="achievements.html" class="project-thumb-link" title="KampusKash hackathon achievement">
+              <img src="images/project-kampuskash.svg" alt="KampusKash student finance platform interface preview" width="600" height="360">
+            </a>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge--olive">UI/UX &amp; Developer</span>
+                <span class="badge">Ongoing</span>
+              </div>
+              <h3>KampusKash</h3>
+              <p>
+                A student finance management platform designed to help university students track budgets, daily expenses, and savings goals. First Runner-Up at KrackedDev Mini Hackathon 2026.
+              </p>
+              <a href="achievements.html" class="project-link">See Hackathon Award &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="development">
+            <a href="skills.html" class="project-thumb-link" title="Explore skills used in Lentra Ilmu">
+              <img src="images/project-lentrailmu.svg" alt="Lentra Ilmu knowledge and content hub thumbnail" width="600" height="360">
+            </a>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge--olive">UI/UX &amp; Developer</span>
+                <span class="badge">In development</span>
+              </div>
+              <h3>Lentra Ilmu</h3>
+              <p>
+                A structured digital knowledge and content hub focused on making study materials, notes, and references cleanly organized and easy to search for learners.
+              </p>
+              <a href="skills.html" class="project-link">Tech Stack Used &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="demo">
+            <a href="contact.html" class="project-thumb-link" title="Inquire about Angkat Kain demo">
+              <img src="images/project-angkatkain.svg" alt="Angkat Kain smart weather demo application thumbnail" width="600" height="360">
+            </a>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge--olive">UI/UX &amp; Developer</span>
+                <span class="badge">Demo application</span>
+              </div>
+              <h3>Angkat Kain</h3>
+              <p>
+                A playful, practical Malaysian weather-alert demo web application that notifies households when rain is approaching so laundry stays dry.
+              </p>
+              <a href="contact.html" class="project-link">Request Demo &rarr;</a>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Personal e-Resume for IMS458 &mdash; Web Design and Development</strong>
+          <span class="footer-sep">|</span>
+          Student ID: 2026101621<br>
+          &copy; 2026 Edriana Makhran
+          <span class="footer-sep">|</span>
+          Best viewed in Chrome, 1366 &times; 768
+          <span class="footer-sep">|</span>
+          Author: Edriana Makhran
+        </div>
+        <div class="footer-links">
+          <a href="contact.html">Contact</a>
+          <span class="footer-sep">|</span>
+          <a href="index.html#sitemap">Sitemap</a>
+          <span class="footer-sep">|</span>
+          <a href="student.html">Student Info</a>
+        </div>
+      </div>
+    </footer>
+    <!-- Floating Back-to-Top Side Bubble -->
+    <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">&uarr;</a>
+
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
