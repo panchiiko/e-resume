@@ -92,56 +92,6 @@
   })();
 
   /* ------------------------------------------------------------------------
-     4. Background Falling Sakura Blossoms (˖𓍢ִ໋❀.ೃ࿔ / °❀.ೃ࿔*)
-     ------------------------------------------------------------------------ */
-  const SakuraBackground = (() => {
-    const SYMBOLS = ['❀', '˖𓍢ִ໋❀.ೃ࿔', '°❀.ೃ࿔*', '❀', 'ೃ࿔*', '˖❀°', '❀'];
-    const PALETTE = ['#e49cb7', '#d888a6', '#f0b8cc', '#c97b99', '#8c9658'];
-    const PETAL_COUNT = 16;
-
-    const createPetal = (index) => {
-      const petal = document.createElement('span');
-      petal.className = 'sakura-petal';
-      petal.textContent = SYMBOLS[index % SYMBOLS.length];
-
-      const leftPct = (Math.random() * 96 + 2).toFixed(1);
-      const sizePx = (12 + Math.random() * 9).toFixed(1);
-      const durationSec = (10 + Math.random() * 10).toFixed(1);
-      const delaySec = (Math.random() * -18).toFixed(1);
-      const swayPx = ((Math.random() > 0.5 ? 1 : -1) * (24 + Math.random() * 44)).toFixed(0);
-      const opacity = (0.38 + Math.random() * 0.36).toFixed(2);
-
-      petal.style.setProperty('--petal-x', `${leftPct}%`);
-      petal.style.setProperty('--petal-size', `${sizePx}px`);
-      petal.style.setProperty('--petal-duration', `${durationSec}s`);
-      petal.style.setProperty('--petal-delay', `${delaySec}s`);
-      petal.style.setProperty('--petal-sway', `${swayPx}px`);
-      petal.style.setProperty('--petal-opacity', opacity);
-      petal.style.setProperty('--petal-color', PALETTE[index % PALETTE.length]);
-
-      return petal;
-    };
-
-    const init = () => {
-      const reducedMotion =
-        window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reducedMotion || document.querySelector('.sakura-layer')) return;
-
-      const layer = document.createElement('div');
-      layer.className = 'sakura-layer';
-      layer.setAttribute('aria-hidden', 'true');
-
-      for (let i = 0; i < PETAL_COUNT; i += 1) {
-        layer.appendChild(createPetal(i));
-      }
-
-      document.body.prepend(layer);
-    };
-
-    return { init };
-  })();
-
-  /* ------------------------------------------------------------------------
      5. Projects Filter Controller (All / Ongoing / In development / Demo)
      ------------------------------------------------------------------------ */
   const ProjectFilterController = (() => {
