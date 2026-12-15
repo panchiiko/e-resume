@@ -373,8 +373,9 @@ main {
 .achievement-photo {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
   margin-bottom: 22px;
   border: 1px solid var(--border-subtle);
 }
