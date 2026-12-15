@@ -370,6 +370,15 @@ main {
   padding: 28px 30px;
 }
 
+.achievement-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 22px;
+  border: 1px solid var(--border-subtle);
+}
+
 .olive-card-header {
   display: flex;
   align-items: baseline;
